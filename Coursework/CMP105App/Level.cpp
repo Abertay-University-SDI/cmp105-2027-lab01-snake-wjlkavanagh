@@ -15,6 +15,12 @@ void Level::handleInput(float dt)
 		std::cout << "left mouse pressed" << std::endl;
 	}
 
+	if (m_input.isRightMousePressed())
+	{
+		std::cout << "right mouse pressed" << std::endl;
+
+	}
+
 }
 
 // Update game objects
